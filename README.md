@@ -1,6 +1,7 @@
 # SMP+
 
 An all-in-one Minecraft plugin for SMP servers with over 100+ Features.
+
 (Every Feature is Off by default)
 
 ## Features
