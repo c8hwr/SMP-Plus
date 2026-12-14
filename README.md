@@ -82,6 +82,7 @@ in-game menu command: `/menu`.
 ## Requirements
 
 - Paper 1.21.6 or newer.
+- Client is also required to be on 1.21.6 or newer. (Because of the new dialogs)
 - Java 21.
 
 Soft Dependencies:
