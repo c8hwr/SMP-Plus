@@ -69,7 +69,7 @@ in-game menu command: `/menu`.
 - **Infinite restock**
 - **Pickup villagers**
 - **Render distance**
-- And many much more!
+- **And so much more!**
 
 ## Permissions
 
