@@ -70,31 +70,6 @@ in-game menu command: `/menu`.
 - **Render distance**
 - And many much more!
 
-## Commands
-
-| Command | What it does |
-| --- | --- |
-| `/menu` | Opens the main settings menu. |
-| `/smpplus` (alias `/smp`) | Plugin admin commands. |
-| `/invsee <player>` | Opens a player's inventory. |
-| `/enderchestsee <player>` (alias `/ecsee`) | Opens a player's ender chest. |
-| `/heal [player]` | Heals a player. |
-| `/freeze <player>` | Freezes a player. |
-| `/grace [minutes]` | Starts a PvP grace period. |
-| `/ban <player> <reason>` / `/unban <player>` / `/banlist` | Ban management. |
-| `/rtp [player]` | Random teleport. |
-| `/rollback [player]` | Rolls back a player. |
-| `/msg`, `/reply`, `/broadcast` | Chat commands. |
-| `/discord`, `/store` | Shows your Discord and store links. |
-| `/back`, `/home`, `/sethome` | Position commands. |
-| `/enchant`, `/mute`, `/glow`, `/unbreakable` | Small admin tools. |
-| `/kit <claim\|list\|save\|load\|give\|view\|delete\|icon\|desc\|perm\|cooldown> <name>` | Kit system. |
-| `/arenarepair <wand\|create\|repair\|check\|remove\|list\|auto> <name>` | Arena repair. Needs WorldEdit or FastAsyncWorldEdit. |
-| `/report [queue] <player> <text>` | Report system. |
-| `/rituals` | Item rituals. |
-| `/altar` | Item altars. |
-
-Every command except /menu and /smpplus is off by default and can be turned on in the menu
 ## Permissions
 
 - `smpplus.admin` – all admin commands.
@@ -122,4 +97,3 @@ Soft Dependencies:
 ## Notes
 
 - Anti xray and shield fixes change Paper's own config files
-- 
