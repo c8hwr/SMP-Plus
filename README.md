@@ -59,6 +59,7 @@ in-game menu command: `/menu`.
 - **Mod detector**
 - **Chat filter**
 - **No chat reports**
+- **Command Blocker**
 
 ### Players and admin
 - **Locator bar**
@@ -69,7 +70,42 @@ in-game menu command: `/menu`.
 - **Infinite restock**
 - **Pickup villagers**
 - **Render distance**
+- **Auto Smelt**
 - **And so much more!**
+
+### Commands
+
+- `/smpplus` (`/smp`)
+- `/menu`
+- `/invsee`
+- `/enderchestsee` (`/ecsee`)
+- `/rollback`
+- `/grace`
+- `/heal`
+- `/msg` (`/tell`)
+- `/reply`
+- `/broadcast` (`/bc`)
+- `/freeze`
+- `/ipget`
+- `/discord`
+- `/store`
+- `/ban`
+- `/unban`
+- `/rtp`
+- `/banlist` (`/bans`)
+- `/back`
+- `/home`
+- `/sethome`
+- `/enchant`
+- `/mute`
+- `/glow`
+- `/unbreakable`
+- `/string`
+- `/kit` (`/kits`)
+- `/arenarepair`
+- `/report` (`/reports`)
+- `/rituals` (`/ritual`)
+- `/altar` (`/altars`)
 
 ## Permissions
 
@@ -92,7 +128,7 @@ Soft Dependencies:
 
 ## Install
 
-1. Drop `SMPPlus-1.0.jar` into your server's `plugins` folder.
+1. Drop `SMPPlus-1.1.jar` into your server's `plugins` folder.
 2. Start the server. 
 3. Join and run `/menu`. 
 
